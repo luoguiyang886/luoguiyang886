@@ -1,16 +1,15 @@
-## Hi there 👋
+## Free browser tools
 
-<!--
-**luoguiyang886/luoguiyang886** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent, privacy-first tools that run in your browser — no upload, no signup, no watermark where noted.
 
-Here are some ideas to get you started:
+### Video tools
+- [BG Remover Video](https://bgvideoremover.com/) — remove the background from a video free, in your browser
+- [Green screen remover](https://bgvideoremover.com/green-screen-remover/) — remove a green screen without a studio
+- [Video background changer](https://bgvideoremover.com/video-background-changer/) — swap a room for a colour, blur or transparent cut-out
+- [Blur video background](https://bgvideoremover.com/blur-video-background/) — keep the person sharp, soften the room
+- [Headbop Maker](https://headbop.bgvideoremover.com/) — turn photos into a beat-synced head bop video
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Work tools
+- [CrewInvoice](https://invoice.bgvideoremover.com/) — free browser invoice generator for contractors
+- [DaysDue UK](https://luoguiyang886.github.io/daysdue/) — UK annual leave, bank holiday and holiday pay calculators
+- [PeakCut self-host notes](https://luoguiyang886.github.io/selfhost-clip-notes/) — hands-on install test notes
